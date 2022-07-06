@@ -13,7 +13,7 @@
 2. Then click on the "configuration menu" button
 3. On the "generic" tab, search "tool" then replace "minecraft:stick" with "litematicatool:the_stick"
 4. Now you can just exit out and your chosen tool for litematica will be the litematica tool.
-![HowToUse](https://www.dropbox.com/s/ezhkw24y8tdrm5v/tutorial.png?dl=1) 
+![HowToUse](https://www.dropbox.com/s/ezhkw24y8tdrm5v/tutorial.png?dl=0) 
 
 ## HOW TO CRAFT:
 put a stick in the bottom left and any plank on the top right in a two by two crafting grid
